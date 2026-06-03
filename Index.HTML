@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoAgro - Agricultura Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🌱 EcoAgro</div>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#praticas">Práticas</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>O Futuro da Agricultura é Sustentável</h1>
+            <p>Cultivando a terra com respeito à natureza, tecnologia de ponta e preservação para as próximas gerações.</p>
+            <a href="#praticas" class="btn">Conhecer Práticas</a>
+        </div>
+    </section>
+
+    <section id="praticas" class="features">
+        <h2>Nossas Práticas Verdes</h2>
+        <div class="grid-container">
+            <div class="card" onclick="destacarCard(this)">
+                <h3>💧 Irrigação Gota a Gota</h3>
+                <p>Redução de até 60% no consumo de água, direcionando a umidade direto para a raiz da planta.</p>
+            </div>
+            <div class="card" onclick="destacarCard(this)">
+                <h3>☀️ Energia Solar</h3>
+                <p>Uso de painéis fotovoltaicos para alimentar os sistemas de bombagem e monitoramento do campo.</p>
+            </div>
+            <div class="card" onclick="destacarCard(this)">
+                <h3>🍂 Rotação de Culturas</h3>
+                <p>Preservação dos nutrientes do solo e controle natural de pragas sem o uso excessivo de químicos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact-section">
+        <h2>Inscreva-se na nossa Newsletter</h2>
+        <p>Receba dicas de manejo sustentável e inovações do campo.</p>
+        <form id="agroForm">
+            <input type="text" id="nome" placeholder="Seu Nome" required>
+            <input type="email" id="email" placeholder="Seu E-mail" required>
+            <button type="submit">Enviar</button>
+        </form>
+        <div id="mensagemSucesso" class="hidden"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 EcoAgro. Cultivando um amanhã melhor.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
